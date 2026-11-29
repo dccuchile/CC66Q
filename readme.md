@@ -16,6 +16,7 @@ Equipo docente 🧑‍🏫:
 | 3 | Word embeddings: word2vec (skip-gram y CBOW), analogías, sesgos, fastText | [PDF](slides/3%20-%20word_embeddings.pdf) | [3-word_embeddings](tutorials/3-word_embeddings.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dccuchile/CC66Q/blob/main/tutorials/3-word_embeddings.ipynb) |
 | 4 | Redes neuronales recurrentes: GRU y LSTM, reconocimiento de entidades, encoder–decoder | [PDF](slides/4%20-%20redes_recurrentes.pdf) | [4-rnn](tutorials/4-rnn.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dccuchile/CC66Q/blob/main/tutorials/4-rnn.ipynb) |
 | 5 | Transformers: atención, multi-head attention, GPT y BERT | [PDF](slides/5%20-%20transformers.pdf) | [5-transformers](tutorials/5-transformers.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dccuchile/CC66Q/blob/main/tutorials/5-transformers.ipynb)<br>[5.2-Bertopic](tutorials/5.2-Bertopic.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dccuchile/CC66Q/blob/main/tutorials/5.2-Bertopic.ipynb) |
+| 6 | Grandes modelos de lenguaje: escala, de modelo base a asistente, prompting, límites y riesgos | [PDF](slides/6%20-%20llms.pdf) | — |
 
 ### Tareas 📝
 
