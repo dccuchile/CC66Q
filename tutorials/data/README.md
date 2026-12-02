@@ -12,3 +12,12 @@ Versión reducida de los embeddings **SBWCE** (*Spanish Billion Words Corpus and
 **Cita:** Cristian Cardellino: *Spanish Billion Words Corpus and Embeddings* (March 2016), https://crscardellino.github.io/SBWCE/
 
 **Licencia:** el recurso original de Cristian Cardellino se distribuye bajo [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Esta versión reducida se distribuye bajo la misma licencia.
+
+## `8-preferencias-tienda.csv`
+
+Pares de preferencias sintéticos para el asistente de una tienda online chilena, usados en el tutorial 8 (aprendizaje por refuerzo para LLMs).
+
+- **Contenido:** 603 pares con las columnas `conjunto`, `tipo`, `tema`, `pregunta`, `elegida`, `rechazada` y `fuente`.
+  - `sesgado` (289 pares): la elegida es larga, amable y dice que sí, y la rechazada es cortante.
+  - `corregido` (314 pares): la tienda no hace lo pedido y la elegida lo dice (`no_honesto_vs_si_inventado`), la elegida es corta y concreta frente a una larga y vacía (`concreta_vs_vacia`), o una elegida amable frente a una cortante (`si_larga_vs_cortante`).
+- **Origen:** los escribió Claude Haiku a partir de una ficha con lo que la tienda hace y no hace. Se descartaron los pares con datos que no estaban en la ficha. La tienda es ficticia.
