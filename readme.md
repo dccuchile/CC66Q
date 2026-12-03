@@ -18,7 +18,7 @@ Equipo docente 🧑‍🏫:
 | 5 | Transformers: atención, multi-head attention, GPT y BERT | [PDF](slides/5%20-%20transformers.pdf) | [5-transformers](tutorials/5-transformers.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dccuchile/CC66Q/blob/main/tutorials/5-transformers.ipynb)<br>[5.2-Bertopic](tutorials/5.2-Bertopic.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dccuchile/CC66Q/blob/main/tutorials/5.2-Bertopic.ipynb) |
 | 6 | Grandes modelos de lenguaje: escala, de modelo base a asistente, prompting, límites y riesgos | [PDF](slides/6%20-%20llms.pdf) | [6-llms](tutorials/6-llms.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dccuchile/CC66Q/blob/main/tutorials/6-llms.ipynb) |
 | 7 | Ajuste fino eficiente: ajuste fino supervisado (SFT), cuantización, LoRA y QLoRA | [PDF](slides/7%20-%20ajuste_fino.pdf) | [7-qlora](tutorials/7-qlora.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dccuchile/CC66Q/blob/main/tutorials/7-qlora.ipynb) |
-| 8 | Aprendizaje por refuerzo para LLMs: RLHF con PPO, GRPO, RLVR y DPO | [PDF](slides/8%20-%20aprendizaje_por_refuerzo.pdf) | |
+| 8 | Aprendizaje por refuerzo para LLMs: RLHF con PPO, GRPO, RLVR y DPO | [PDF](slides/8%20-%20aprendizaje_por_refuerzo.pdf) | [8-rl](tutorials/8-rl.ipynb) [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dccuchile/CC66Q/blob/main/tutorials/8-rl.ipynb) |
 
 ### Tareas 📝
 
